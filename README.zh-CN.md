@@ -48,10 +48,10 @@ npx skills add LittleSound/walkthrough-to-game -g -a codex claude-code -y
 在 Codex 里，完整提示词只有这一行。
 
 ```text
-$walkthrough-to-game Super Metroid
+$walkthrough-to-game 超级银河战士
 ```
 
-在 Claude Code 里，用 `/walkthrough-to-game Super Metroid`。
+在 Claude Code 里，用 `/walkthrough-to-game 超级银河战士`。
 
 只给游戏名时，攻略 Agent 需要联网查阅公开资料。
 
