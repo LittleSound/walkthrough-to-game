@@ -6,6 +6,13 @@ Give your coding agent a game title or a text walkthrough. Get an original brows
 
 The agent building the game sees only an anonymized guide and your creative brief. It has to invent the world, then play through it to check that the guide works.
 
+<p align="center">
+  <a href=".github/images/bomb-me-up-rescue.jpg"><img src=".github/images/bomb-me-up-rescue.jpg" width="49%" alt="A kitten reaches for a pink bird trapped inside a winged heart tangled in thorns."></a>
+  <a href=".github/images/bomb-me-up-portal.jpg"><img src=".github/images/bomb-me-up-portal.jpg" width="49%" alt="The kitten rides a blast toward a glowing blue portal in a purple cavern."></a>
+</p>
+
+*From **Bomb Me Up**, the experiment behind this skill. The guide told you how to reach the portal with two bombs. The game gave you a friend to rescue.*
+
 ## Install
 
 Run this in your project folder with [Node.js 22.20 or later](https://github.com/vercel-labs/skills#quick-start). Add `-g` to install across projects.
@@ -81,4 +88,4 @@ Your main agent asks about scope, creative direction, language, and platform. It
 
 The original title, dialogue, assets, and exact maps stay out of the developer's session. You get progress updates, in-game images, and a playable link. The browser is the default target unless you choose another platform.
 
-[Read the skill in Simplified Chinese](SKILL.md) · [CC BY 4.0](LICENSE) · [LittleSound](https://github.com/LittleSound)
+[Read the skill in Simplified Chinese](SKILL.md) · [CC BY 4.0](LICENSE) (excludes game screenshots) · [LittleSound](https://github.com/LittleSound)
