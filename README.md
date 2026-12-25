@@ -87,17 +87,17 @@ $walkthrough-to-game The Lost Vikings
 
 The guide writer needs web access to research the game.
 
-**Already have a walkthrough?** Attach it in place of the title.
+**Already have a walkthrough?** Give it directly to the guide writer in place of the title.
 
 ## Inside the clean room
 
-Your main agent asks about scope, creative direction, language, and platform. It keeps the guide writer and developer in separate sessions. The developer gets two files that stay unchanged throughout the build.
+Your main agent confirms the scope, creative direction, language, and platform, then starts the guide writer and developer in separate sessions. It transfers only `game-process.txt` to the developer’s workspace without reading or editing it.
 
 | File | Contents |
 | --- | --- |
 | `game-process.txt` | Rules, moves, timing, choices, and consequences. |
-| `initial-requirements.txt` | Your creative brief, target platform, and delivery requirements. |
+| `initial-requirements.txt` | The first task message, saved verbatim by the developer before work begins. |
 
-The original title, dialogue, assets, and exact maps stay out of the developer's session. You get progress updates, in-game images, and a playable link. The browser is the default target unless you choose another platform.
+The original title, dialogue, assets, and exact maps stay out of the developer's session. The main agent only reports completion status. The developer shares the playable link and in-game images directly with you. The browser is the default target unless you choose another platform.
 
 [Read the skill in Simplified Chinese](SKILL.md) · [CC BY 4.0](LICENSE) (excludes game screenshots) · [LittleSound](https://github.com/LittleSound)
