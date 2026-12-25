@@ -45,13 +45,25 @@ Use a coding agent that can build and run games and start **two isolated session
 
 ## Start with a game title
 
-In Codex, the entire prompt fits on one line.
+Copy one of these prompts into Codex, or substitute a game of your own. In Claude Code, replace the leading `$` with `/`.
+
+**Exploration** · Return with a new ability and find a way past an old obstacle.
 
 ```text
 $walkthrough-to-game Super Metroid
 ```
 
-In Claude Code, use `/walkthrough-to-game Super Metroid`.
+**Scale puzzles** · Shrink down and a crack in the wall becomes a passage.
+
+```text
+$walkthrough-to-game The Legend of Zelda: The Minish Cap
+```
+
+**Teamwork** · Switch between three characters and combine their abilities to get everyone to the exit.
+
+```text
+$walkthrough-to-game The Lost Vikings
+```
 
 The guide writer needs web access to research the game.
 

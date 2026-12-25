@@ -45,13 +45,25 @@ npx skills add LittleSound/walkthrough-to-game -g -a codex claude-code -y
 
 ## 给个游戏名就能开始
 
-在 Codex 里，完整提示词只有这一行。
+任选一条粘贴到 Codex，也可以换成你喜欢的游戏名。在 Claude Code 里，把开头的 `$` 换成 `/`。
+
+**探索与折返** · 学会新能力，回到原先走不通的地方，找到新的出路。
 
 ```text
 $walkthrough-to-game 超级银河战士
 ```
 
-在 Claude Code 里，用 `/walkthrough-to-game 超级银河战士`。
+**大小变换** · 身体缩小后，墙上的一道裂缝也能变成通道。
+
+```text
+$walkthrough-to-game 塞尔达传说：缩小帽
+```
+
+**角色协作** · 在三个角色之间切换，组合各自的能力，让所有人都抵达出口。
+
+```text
+$walkthrough-to-game 失落的维京人
+```
 
 只给游戏名时，攻略 Agent 需要联网查阅公开资料。
 
