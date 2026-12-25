@@ -43,41 +43,19 @@ For a manual install, save [SKILL.md](https://raw.githubusercontent.com/LittleSo
 
 Use a coding agent that can build and run games and start **two isolated sessions** with separate contexts and working directories.
 
-## Try a one-room game
+## Start with a game title
 
-Paste this into a new chat. To invoke the skill explicitly, use `$walkthrough-to-game` in Codex or `/walkthrough-to-game` in Claude Code.
-
-```text
-Use walkthrough-to-game to build a one-room browser game.
-Set it in a clockmaker's workshop at midnight.
-
-Here's the entire walkthrough.
-
-1. Stand on the left pressure plate and record yourself for five seconds.
-2. Play back the recording. Your echo holds the left plate.
-3. Step on the right plate before the recording ends.
-   When both plates are held, the door latches open. Walk through.
-```
-
-Now change just the setting to **a shadow theater**. In the workshop, a clockwork double might take your place. On stage, your shadow might peel away from your feet. The same three steps should get you out of both rooms.
-
-**Try skipping the recording.** If you can open the door by stepping on each plate in turn, what did you need the echo for?
-
-## Start with a title or a file
-
-**Just a title?** The guide writer needs web access to research it.
+In Codex, the entire prompt fits on one line.
 
 ```text
-Use walkthrough-to-game with the Tower of Hanoi as a reference.
-Make a game about moving three planets between stars. Design it for my phone.
+$walkthrough-to-game Super Metroid
 ```
 
-**Already have a walkthrough?** Attach it and describe the world you want.
+In Claude Code, use `/walkthrough-to-game Super Metroid`.
 
-```text
-Use walkthrough-to-game with the attached guide. Keep both endings.
-Set the game in a flooded lighthouse and tell the story without dialogue.
-```
+The guide writer needs web access to research the game.
+
+**Already have a walkthrough?** Attach it in place of the title.
 
 ## Inside the clean room
 
