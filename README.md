@@ -1,5 +1,7 @@
 # Walkthrough to Game
 
+🌐 **English**　·　[**简体中文**](README.zh-CN.md)
+
 **Could you build a game knowing only how to beat it?**
 
 Give your coding agent a game title or a text walkthrough. Get an original browser game you can beat with the same instructions.
