@@ -47,6 +47,22 @@ For a manual install, save [SKILL.md](https://raw.githubusercontent.com/LittleSo
 
 Use a coding agent that can build and run games and start **two isolated sessions** with separate contexts and working directories.
 
+## Update
+
+For a project install, run this from the project directory.
+
+```sh
+npx skills update walkthrough-to-game -p
+```
+
+For a global install, run this from any directory.
+
+```sh
+npx skills update walkthrough-to-game -g
+```
+
+If you installed manually, replace your existing file with the latest [SKILL.md](https://raw.githubusercontent.com/LittleSound/walkthrough-to-game/main/SKILL.md).
+
 ## Start with a game title
 
 Copy one of these prompts into Codex, or substitute a game of your own. In Claude Code, replace the leading `$` with `/`.

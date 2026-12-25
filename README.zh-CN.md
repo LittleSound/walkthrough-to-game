@@ -47,6 +47,22 @@ npx skills add LittleSound/walkthrough-to-game -g -a codex claude-code -y
 
 你的编程 Agent 需要能构建和运行游戏，并能创建**两个相互隔离的会话**，各自拥有独立的上下文和工作目录。
 
+## 更新
+
+如果安装在项目中，请在项目目录下运行以下命令。
+
+```sh
+npx skills update walkthrough-to-game -p
+```
+
+如果是全局安装，在任意目录下运行以下命令。
+
+```sh
+npx skills update walkthrough-to-game -g
+```
+
+如果是手动安装，下载最新版 [SKILL.md](https://raw.githubusercontent.com/LittleSound/walkthrough-to-game/main/SKILL.md)，覆盖原文件即可。
+
 ## 给个游戏名就能开始
 
 任选一条粘贴到 Codex，也可以换成你喜欢的游戏名。在 Claude Code 里，把开头的 `$` 换成 `/`。
