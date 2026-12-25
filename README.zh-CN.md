@@ -15,6 +15,10 @@
 
 *这个 Skill 源于一次游戏创作实验《Bomb Me Up》。攻略告诉你如何用两颗炸弹抵达传送门。游戏给了你一个值得去救的朋友。*
 
+这次实验的原作是 **[《Öoo》](https://store.steampowered.com/app/2721890/)**，由 NamaTakahashi、tiny cactus studio 和 Tsuyomi 开发。《Bomb Me Up》的炸弹机制、通关路线和解谜思路都来自《Öoo》。开发 Agent 只通过一份匿名文字攻略了解这些设计。
+
+我非常喜欢《Öoo》，真心推荐大家[去 Steam 玩玩原作](https://store.steampowered.com/app/2721890/)。
+
 ## 安装
 
 在项目目录下运行以下命令，需要 [Node.js 22.20 或更高版本](https://github.com/vercel-labs/skills#quick-start)。想在所有项目中使用，可以加上 `-g`。

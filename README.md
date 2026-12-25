@@ -15,6 +15,10 @@ The agent building the game sees only an anonymized guide and your creative brie
 
 *From **Bomb Me Up**, the experiment behind this skill. The guide told you how to reach the portal with two bombs. The game gave you a friend to rescue.*
 
+I based this experiment on **[Öoo](https://store.steampowered.com/app/2721890/)**, a puzzle game by NamaTakahashi, tiny cactus studio, and Tsuyomi. **Bomb Me Up** draws its bomb mechanics, progression, and puzzle solutions from Öoo. The developer agent learned all three from an anonymized walkthrough.
+
+I loved Öoo and highly recommend [playing the original on Steam](https://store.steampowered.com/app/2721890/).
+
 ## Install
 
 Run this in your project folder with [Node.js 22.20 or later](https://github.com/vercel-labs/skills#quick-start). Add `-g` to install across projects.
