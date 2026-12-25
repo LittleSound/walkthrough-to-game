@@ -45,7 +45,7 @@ npx skills add LittleSound/walkthrough-to-game -g -a codex claude-code -y
 
 </details>
 
-你的编程 Agent 需要能构建和运行游戏，并能创建**两个相互隔离的会话**，各自拥有独立的上下文和工作目录。
+自动模式需要能构建和运行游戏、创建两个独立会话的 Agent。你也可以[手动分两步运行](#手动分两步运行)，自己交接文件。
 
 ## 更新
 
@@ -88,6 +88,32 @@ $walkthrough-to-game 失落的维京人
 只给游戏名时，攻略 Agent 需要联网查阅公开资料。
 
 **已经有攻略了？** 将攻略文件直接提供给攻略 Agent 即可，无需提供游戏名。
+
+## 手动分两步运行
+
+准备两个独立的项目目录，分别安装下面的 Skill。每一步都开一个全新会话，手动模式无需安装主控 Skill。
+
+**1. 写攻略。** 在第一个目录安装 [write-walkthrough](skills/write-walkthrough/SKILL.md)，然后给出游戏名或已有攻略。
+
+```sh
+npx skills add LittleSound/walkthrough-to-game --skill write-walkthrough
+```
+
+```text
+$write-walkthrough 超级银河战士
+```
+
+**2. 做游戏。** 只把生成的 `game-process.txt` 复制到第二个目录。在那里安装 [build-game](skills/build-game/SKILL.md)，再开新会话。不要带入游戏名、聊天记录或原始资料。
+
+```sh
+npx skills add LittleSound/walkthrough-to-game --skill build-game
+```
+
+```text
+$build-game
+```
+
+两个 Skill 都禁止访问另外两个 Skill 及相关文件，也禁止阅读三者的 README。禁令会列出名称。若需强制隔离，请分别限制文件、会话和记忆访问权限。提示词无法保证 Agent 猜不到任务之间的关系。
 
 ## 净室里发生了什么？
 

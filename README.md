@@ -45,7 +45,7 @@ For a manual install, save [SKILL.md](https://raw.githubusercontent.com/LittleSo
 
 </details>
 
-Use a coding agent that can build and run games and start **two isolated sessions** with separate contexts and working directories.
+Automatic mode needs an agent that can build and run games and start two isolated sessions. You can also [run the two steps manually](#run-the-two-steps-manually) and transfer the file yourself.
 
 ## Update
 
@@ -88,6 +88,32 @@ $walkthrough-to-game The Lost Vikings
 The guide writer needs web access to research the game.
 
 **Already have a walkthrough?** Give it directly to the guide writer in place of the title.
+
+## Run the two steps manually
+
+Use two separate project folders and start a fresh session for each step. You can skip installing the coordinator.
+
+**1. Write the walkthrough.** Install [write-walkthrough](skills/write-walkthrough/SKILL.md) in the first folder, then supply a game title or an existing guide.
+
+```sh
+npx skills add LittleSound/walkthrough-to-game --skill write-walkthrough
+```
+
+```text
+$write-walkthrough Super Metroid
+```
+
+**2. Build the game.** Copy only the resulting `game-process.txt` into the second folder. Install [build-game](skills/build-game/SKILL.md) there and open a new session. Leave the title, chat history, and source material behind.
+
+```sh
+npx skills add LittleSound/walkthrough-to-game --skill build-game
+```
+
+```text
+$build-game
+```
+
+Each skill names the other two and forbids accessing them, their files, or any of the three READMEs. For enforced isolation, restrict file, session, and memory access separately. An agent may still infer how the tasks relate.
 
 ## Inside the clean room
 
